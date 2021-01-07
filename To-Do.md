@@ -10,4 +10,12 @@ Front End
 
 As soon as you click on one of the categories, Golf for example we enter a new "universe" of posts. The structure could be the exact same as the home page, that is on the left we have the further breakdown of categories which would be tournaments (US Masters 2021, PGA Championship 2021) and on the right we have "Hot Posts". Since we are in a new universe of posts (golf ones) the hot posts will come from this new subset and can be any post within the golf section (e.g. Golf/US Masters 2021/Top 5, Golf/PGA Championship 2021/Missed Cut). So we can reuse the home page component for the increasing layers of specificity if that makes sense. 
 
-The specificity increases until you get to a *market* which is the most specific categorisation of a bet. i.e. You can't just bet on Golf/US Masters 2021. You bet on Golf/US Masters 2021/Winner. Or Football/Premier League/Man Utd V Liverpool/Final Score. Once you get to a "market" page this is when the components should change. This component will consist of a "market thread" and perhaps other information like the odds being offered across various bookies for that market. 
+The specificity increases until you get to a *market* which is the most specific categorisation of a bet. i.e. You can't just bet on Golf/US Masters 2021. You bet on Golf/US Masters 2021/Winner. Or Football/Premier League/Man Utd V Liverpool/Final Score. Once you get to a "market" page this is when the components should change. This component will consist of a "market thread" and perhaps other information like the odds being offered across various bookies for that market.  
+
+
+
+
+FAR OUT OBJECTIVES
+
+- Users should be able to tag each other in posts
+....
